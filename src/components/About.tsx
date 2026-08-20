@@ -53,7 +53,7 @@ export default function About() {
                 highly motivated{" "}
                 <span className="text-white font-medium">B.Tech Computer Science</span>{" "}
                 graduate from APJ Abdul Kalam Technological University, based in{" "}
-                <span className="text-violet-400 font-medium">Madinat Zayed, UAE</span>.
+                <span className="text-violet-400 font-medium">Kerala, India</span>.
               </p>
               <p>
                 I have a strong foundation in{" "}
